@@ -19,7 +19,7 @@ Computer Science student at Al-Balqa Applied University and Common Core student 
 | DataDeck | Python, OOP and design patterns |
 | Libft | C, memory management and utility functions |
 
-Project descriptions and my other coursework are available in my [portfolio](https://hkhasawn.github.io/portfolio/). Source repositories for these projects are currently private.
+Project descriptions and my other coursework are available in my [portfolio](https://hkhasawn.github.io/portfolio/). The source code is publicly available on [GitHub](https://github.com/hkhasawn?tab=repositories).
 
 ## Currently learning
 
